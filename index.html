@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1117">
+  <title>投前审片 · 千川素材预审</title>
+  <style>
+    :root{--bg:#0b1117;--panel:#111b25;--panel2:#15212c;--line:#263541;--text:#edf3f5;--muted:#91a0aa;--lime:#c9fa62;--blue:#86d8ff;--red:#ff6e72;--amber:#ffc86a;--green:#7de0ae;--shadow:0 18px 60px #0005}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(900px 450px at 78% -5%,#203a424d,transparent 70%),var(--bg);color:var(--text);font:14px/1.55 Inter,"PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.01em}
+    a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}button,input,textarea,select{font:inherit}button{cursor:pointer}
+    .wrap{max-width:1280px;margin:0 auto;padding:28px 28px 48px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:32px}.brand{display:flex;gap:12px;align-items:center}.mark{width:36px;height:36px;border-radius:12px;background:var(--lime);color:#10170e;display:grid;place-items:center;font-weight:900;font-size:18px}.brand strong{display:block;font-size:15px;letter-spacing:.08em}.brand small{color:var(--muted);font-size:11px}.top-right{display:flex;gap:10px;align-items:center}.local-tag,.version{border:1px solid var(--line);border-radius:999px;padding:7px 11px;color:#b9c7ce;font-size:11px}.local-tag i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:7px;box-shadow:0 0 10px #7de0ae88}
+    .hero{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin:0 0 25px}.eyebrow{color:var(--lime);text-transform:uppercase;font-size:11px;font-weight:800;letter-spacing:.18em}.hero h1{font-size:clamp(28px,4vw,43px);line-height:1.1;margin:9px 0 12px;letter-spacing:-.04em}.hero p{margin:0;color:var(--muted);max-width:680px}.hero-note{max-width:270px;color:#b8c4ca;font-size:11px;border-left:2px solid var(--lime);padding:2px 0 2px 13px}.layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,.8fr);gap:18px;align-items:start}.stack{display:grid;gap:16px}.card{background:linear-gradient(145deg,#131f29,#101820);border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow);overflow:hidden}.card-head{padding:17px 19px 13px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #26354199}.head-title{display:flex;align-items:center;gap:10px}.step{width:24px;height:24px;border:1px solid #60727f;border-radius:8px;display:grid;place-items:center;color:var(--lime);font-weight:800;font-size:11px}.card h2{font-size:14px;margin:0}.card-head p{margin:2px 0 0;font-size:11px;color:var(--muted)}.card-body{padding:18px 19px}.drop{border:1px dashed #536875;border-radius:14px;min-height:150px;display:grid;place-items:center;text-align:center;padding:20px;background:#0c141b;transition:.2s}.drop.over{border-color:var(--lime);background:#c9fa620d}.drop-icon{width:36px;height:36px;margin:0 auto 10px;border-radius:12px;background:#1d2b35;color:var(--lime);display:grid;place-items:center;font-size:19px}.drop b{font-size:13px}.drop p{margin:4px 0 0;color:var(--muted);font-size:11px}.file-btn,.ghost-btn,.primary{border:0;border-radius:10px;padding:10px 14px;font-weight:750;transition:.18s}.file-btn{display:inline-block;background:#d5ff82;color:#17200c;margin-top:12px}.file-btn:hover,.primary:hover{transform:translateY(-1px);filter:brightness(1.04)}input[type=file]{position:absolute;opacity:0;width:1px;height:1px}.file-meta{display:none;margin-top:14px;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:start}.file-meta.show{display:grid}.file-info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.meta-box{padding:10px;border-radius:10px;background:#0c151c;border:1px solid #253541}.meta-box span{display:block;font-size:10px;color:var(--muted)}.meta-box b{font-size:12px;word-break:break-word}.video-box{width:160px;border-radius:11px;overflow:hidden;background:#070b0e;border:1px solid var(--line)}.video-box video{display:block;width:100%;max-height:220px}.frames{display:flex;gap:9px;overflow:auto;margin-top:12px}.frames canvas{width:104px;height:76px;object-fit:cover;border-radius:8px;border:1px solid var(--line);background:#091017}.tiny{font-size:10px;color:var(--muted)}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{margin-bottom:14px}.field:last-child{margin-bottom:0}.field label{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#c7d2d7;font-weight:700;margin-bottom:7px}.field label span{font-weight:400;color:var(--muted)}textarea,select,input[type=text]{width:100%;border:1px solid #344652;border-radius:10px;background:#0c151c;color:var(--text);padding:11px 12px;outline:none}textarea{resize:vertical;min-height:116px}textarea:focus,select:focus,input:focus{border-color:#9dcc64;box-shadow:0 0 0 3px #c9fa6212}textarea::placeholder,input::placeholder{color:#62717c}select{appearance:auto} .manual-list{display:grid;gap:8px}.check-row{display:grid;grid-template-columns:minmax(0,1fr) 128px;align-items:center;gap:12px;padding:10px 11px;background:#0c151c;border:1px solid #23323d;border-radius:10px}.check-row b{display:block;font-size:11px}.check-row small{color:var(--muted);font-size:10px}.check-row select{padding:7px 8px;font-size:10px}.primary{width:100%;padding:13px;background:var(--lime);color:#17200c;font-size:13px;margin-top:14px}.button-row{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}.ghost-btn{background:#1b2a35;border:1px solid #344652;color:#dce6e9;font-size:11px}.ghost-btn:hover{background:#213541}
+    .results{min-height:220px}.empty{height:175px;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:12px}.empty-icon{font-size:26px;color:#51616c;margin-bottom:6px}.summary{padding:16px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}.summary h3{margin:0;font-size:15px}.summary p{margin:4px 0 0;color:var(--muted);font-size:11px}.badge{font-size:10px;border-radius:999px;padding:6px 9px;font-weight:800;white-space:nowrap}.badge.high{background:#ff6e721c;color:#ff8589;border:1px solid #ff6e7255}.badge.mid{background:#ffc86a1c;color:#ffd483;border:1px solid #ffc86a55}.badge.low{background:#7de0ae1c;color:#8ce7b7;border:1px solid #7de0ae55}.result-list{padding:11px 14px 15px;display:grid;gap:8px}.issue{display:grid;grid-template-columns:7px minmax(0,1fr);gap:10px;padding:10px 11px;border:1px solid #293945;border-radius:11px;background:#0c151c}.dot{width:7px;height:7px;border-radius:50%;margin-top:6px;background:var(--amber)}.issue.high .dot{background:var(--red)}.issue.low .dot{background:var(--green)}.issue b{font-size:11px;display:block}.issue p{font-size:10px;color:#a9b7bd;margin:3px 0 0}.issue .kind{font-size:9px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}.frame-review{padding:14px 17px 17px;border-top:1px solid var(--line)}.frame-review h3{font-size:12px;margin:0 0 4px}.frame-review p{font-size:10px;color:var(--muted);margin:0 0 9px}.frame-check{display:grid;grid-template-columns:1fr 1fr;gap:7px}.frame-check label{display:flex;gap:8px;align-items:flex-start;padding:8px;border-radius:9px;background:#0c151c;border:1px solid #253541;font-size:10px;color:#c4d0d5}.frame-check input{accent-color:var(--lime);margin-top:2px}.sources{padding:15px 17px;display:grid;gap:10px}.source{display:grid;grid-template-columns:24px 1fr;gap:9px}.source .num{width:22px;height:22px;border:1px solid #324653;border-radius:7px;display:grid;place-items:center;font-size:10px;color:var(--lime)}.source b{display:block;font-size:11px}.source p{margin:2px 0 0;color:var(--muted);font-size:10px}.disclaimer{border:1px solid #594b2c;background:#322b1c55;border-radius:12px;padding:12px 13px;color:#cbbd9e;font-size:10px}.disclaimer strong{color:#ffda91}.footer{margin-top:18px;display:flex;justify-content:space-between;gap:15px;color:#72818a;font-size:10px}.hidden{display:none!important}.pill{color:var(--lime);background:#c9fa6212;border:1px solid #c9fa6233;border-radius:999px;padding:4px 8px;font-size:9px;font-weight:800}
+    @media(max-width:900px){.layout{grid-template-columns:1fr}.hero{display:block}.hero-note{margin-top:18px;max-width:none}.top{margin-bottom:24px}}@media(max-width:560px){.wrap{padding:17px 13px 35px}.top-right .version{display:none}.row{grid-template-columns:1fr}.file-meta.show{grid-template-columns:1fr}.video-box{width:100%;max-width:250px}.file-info{grid-template-columns:1fr 1fr}.frame-check{grid-template-columns:1fr}.check-row{grid-template-columns:minmax(0,1fr) 112px}.footer{display:block}.footer span{display:block;margin:5px 0}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><div class="mark">审</div><div><strong>投前审片</strong><small>CREATIVE PRE-FLIGHT</small></div></div>
+    <div class="top-right"><span class="local-tag"><i></i>文件仅在本机浏览器处理</span><span class="version">规则库 · 2026.12</span></div>
+  </header>
+  <section class="hero">
+    <div><div class="eyebrow">QIANCHUAN PRECHECK / 01</div><h1>先过一遍规则，<br>再把素材送审。</h1><p>上传视频、粘贴口播，快速排查常见素材风险。检查结果包含规则线索和修改建议，适合投放前自查。</p></div>
+    <div class="hero-note">这是本地预审工具，不连接巨量千川审核系统。不能预测官方最终审核结果。</div>
+  </section>
+  <main class="layout">
+    <div class="stack">
+      <section class="card">
+        <div class="card-head"><div class="head-title"><span class="step">01</span><div><h2>导入视频素材</h2><p>选择视频后在本机预览并查看基础信息</p></div></div><span class="pill">本地处理</span></div>
+        <div class="card-body">
+          <div class="drop" id="dropZone"><div><div class="drop-icon">↑</div><b>拖入视频，或从设备选择</b><p>视频不会上传到服务器。支持浏览器可播放的视频格式。</p><label class="file-btn" for="videoFile">选择视频</label><input id="videoFile" type="file" accept="video/*"></div></div>
+          <div id="fileMeta" class="file-meta">
+            <div><div class="file-info"><div class="meta-box"><span>文件</span><b id="fileName">—</b></div><div class="meta-box"><span>时长</span><b id="duration">—</b></div><div class="meta-box"><span>画面尺寸</span><b id="dimensions">—</b></div><div class="meta-box"><span>文件大小</span><b id="fileSize">—</b></div><div class="meta-box"><span>视频编码信息</span><b id="mimeType">—</b></div><div class="meta-box"><span>抽帧</span><b id="frameCount">等待抽帧</b></div></div>
+              <div style="display:flex;gap:8px;align-items:center;margin-top:10px"><button class="ghost-btn" id="sampleBtn" type="button">抽取关键帧预览</button><span class="tiny">用于人工检查画面，不做自动识别</span></div><div class="frames" id="frames"></div>
+            </div>
+            <div class="video-box"><video id="preview" controls playsinline></video></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-head"><div class="head-title"><span class="step">02</span><div><h2>填写投放信息</h2><p>用商品类别和可提供的凭证，校对口播声明</p></div></div></div>
+        <div class="card-body">
+          <div class="row">
+            <div class="field"><label for="category">商品/服务类别 <span>用于提示行业风险</span></label><select id="category"><option value="general">普通商品</option><option value="beauty">美妆个护</option><option value="food">食品饮料</option><option value="health">医疗健康/保健</option><option value="finance">金融服务</option><option value="education">教育培训</option><option value="local">本地生活/服务</option></select></div>
+            <div class="field"><label for="landing">落地页或商品页 <span>可选</span></label><input id="landing" type="text" placeholder="填写商品链接或商品名称"></div>
+          </div>
+          <div class="field"><label for="script">口播/字幕/画面文案 <span>支持粘贴完整脚本</span></label><textarea id="script" placeholder="粘贴视频口播、字幕和画面上出现的文字。文字越完整，规则扫描越有用。"></textarea></div>
+          <div class="field"><label for="evidence">卖点及证明材料 <span>如检测报告、授权、活动规则</span></label><textarea id="evidence" style="min-height:76px" placeholder="写明哪些卖点有依据，或有哪些资质/证明材料。没有就留空。"></textarea></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-head"><div class="head-title"><span class="step">03</span><div><h2>人工确认画面与资质</h2><p>抽帧后按实际视频内容逐项检查</p></div></div></div>
+        <div class="card-body"><div id="manualList" class="manual-list"></div><button class="primary" id="reviewBtn" type="button">开始本地预审</button><div class="button-row"><button class="ghost-btn" id="resetBtn" type="button">清空本次检查</button><button class="ghost-btn" id="exportBtn" type="button" disabled>导出预审记录</button></div></div>
+      </section>
+    </div>
+
+    <aside class="stack">
+      <section class="card">
+        <div class="card-head"><div class="head-title"><span class="step">04</span><div><h2>预审结果</h2><p>风险线索 + 下一步处理建议</p></div></div></div>
+        <div class="results" id="results"><div class="empty"><div><div class="empty-icon">◌</div><b>等待开始检查</b><div>上传素材并填写口播后，结果会显示在这里。</div></div></div></div>
+        <div class="frame-review"><h3>快速检查清单</h3><p>以下项目需要结合视频实际画面和商品资料人工确认。</p><div class="frame-check">
+          <label><input type="checkbox" class="quick" value="字幕清楚、没有错字或无意义字符">字幕清楚，无错字</label>
+          <label><input type="checkbox" class="quick" value="商品展示与商品页一致">视频商品与商品页一致</label>
+          <label><input type="checkbox" class="quick" value="人物、品牌、图片和音乐已获授权">人物/品牌/音乐已获授权</label>
+          <label><input type="checkbox" class="quick" value="没有误导性对比或虚构效果">没有虚构或误导性效果</label>
+        </div></div>
+      </section>
+      <div class="disclaimer"><strong>使用边界</strong><br>当前版本只扫描你粘贴的文字、视频技术信息和人工勾选项；不会自动识别视频画面、语音、资质真伪或商品行业准入。公开规则会更新，最终以千川系统审核为准。</div>
+      <section class="card">
+        <div class="card-head"><div class="head-title"><span class="step">05</span><div><h2>规则依据</h2><p>公开规则来源，可点开核对</p></div></div></div>
+        <div class="sources">
+          <div class="source"><span class="num">01</span><div><b><a href="https://school.jinritemai.com/doudian/web/articlev0/aJq691ZQMKv2" target="_blank" rel="noreferrer">巨量千川准入&管控规则指引</a></b><p>包含禁限投品类、资质要求、素材规范、虚假宣传及商品相关性等章节。</p></div></div>
+          <div class="source"><span class="num">02</span><div><b><a href="https://school.jinritemai.com/doudian/web/articlev0/aJqVBbdvKUrd" target="_blank" rel="noreferrer">巨量千川平台服务管理规范 V3.3</a></b><p>涉及内容不规范、资质缺失及违规投放处理等要求。</p></div></div>
+          <div class="source"><span class="num">03</span><div><b><a href="https://school.oceanengine.com/help" target="_blank" rel="noreferrer">巨量引擎规则中心</a></b><p>规则中心会更新行业审核要求和素材避坑指南。</p></div></div>
+        </div>
+      </section>
+    </aside>
+  </main>
+  <footer class="footer"><span>投前审片 · 本地预审演示版</span><span>GitHub Pages 兼容 · 无服务器 · 无外部依赖</span><span>规则更新时间：2026-12-09</span></footer>
+</div>
+<script>
+(() => {
+  const $ = s => document.querySelector(s);
+  const $$ = s => [...document.querySelectorAll(s)];
+  const videoInput=$('#videoFile'), preview=$('#preview'), drop=$('#dropZone'), meta=$('#fileMeta');
+  let currentFile=null, currentUrl=null, latestReport=null;
+  const checks=[
+    ['行业与商品资质','该商品/服务是否需要特殊资质，账户和商品资质是否齐全？','high'],
+    ['效果和功效证明','视频中的功效、效果、数据、前后对比是否有真实依据？','high'],
+    ['商品与落地页一致','视频展示的商品、规格、价格、优惠和落地页是否一致？','medium'],
+    ['授权与知识产权','人物肖像、品牌标识、图片、音乐和视频片段是否获授权？','high'],
+    ['广告表达与用户体验','字幕是否清楚，视频是否完整、清晰，是否有错字或无意义内容？','medium'],
+    ['联系方式与站外引导','是否出现微信、二维码、电话、加群等站外联系方式或导流？','high']
+  ];
+  $('#manualList').innerHTML=checks.map((c,i)=>`<div class="check-row"><div><b>${c[0]}</b><small>${c[1]}</small></div><select data-check="${i}" aria-label="${c[0]}"><option value="pending">未检查</option><option value="ok">已核对</option><option value="issue">存在问题</option></select></div>`).join('');
+
+  function fmtTime(s){if(!Number.isFinite(s))return '—';const m=Math.floor(s/60),sec=Math.floor(s%60);return `${m}:${String(sec).padStart(2,'0')}`}
+  function fmtSize(n){return n<1024*1024?`${(n/1024).toFixed(0)} KB`:`${(n/1024/1024).toFixed(1)} MB`}
+  function loadFile(file){if(!file)return;if(!file.type.startsWith('video/')){alert('请选择视频文件。');return}currentFile=file;if(currentUrl)URL.revokeObjectURL(currentUrl);currentUrl=URL.createObjectURL(file);preview.src=currentUrl;meta.classList.add('show');$('#fileName').textContent=file.name;$('#fileSize').textContent=fmtSize(file.size);$('#mimeType').textContent=file.type||'浏览器未报告';$('#duration').textContent='读取中…';$('#dimensions').textContent='读取中…';$('#frames').innerHTML='';$('#frameCount').textContent='等待抽帧';latestReport=null;$('#exportBtn').disabled=true;preview.onloadedmetadata=()=>{$('#duration').textContent=fmtTime(preview.duration);$('#dimensions').textContent=`${preview.videoWidth} × ${preview.videoHeight}`};}
+  videoInput.addEventListener('change',e=>loadFile(e.target.files[0]));
+  ['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('over')}));
+  ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('over')}));
+  drop.addEventListener('drop',e=>loadFile(e.dataTransfer.files[0]));
+  $('#sampleBtn').addEventListener('click',async()=>{if(!currentFile){alert('请先选择视频。');return}if(!Number.isFinite(preview.duration)||preview.duration<=0){alert('视频信息尚未读取完成。');return}const count=Math.min(6,Math.max(3,Math.ceil(preview.duration/8))), times=Array.from({length:count},(_,i)=>preview.duration*(i/(count-1)));const box=$('#frames');box.innerHTML='';for(const t of times){await new Promise(resolve=>{const draw=()=>{const c=document.createElement('canvas');c.width=320;c.height=180;const ctx=c.getContext('2d');ctx.drawImage(preview,0,0,c.width,c.height);c.title=`${fmtTime(t)} · 点击预览该时间点`;box.appendChild(c);resolve()};if(preview.readyState>=2&&Math.abs(preview.currentTime-t)<0.05){draw();return}const done=()=>{preview.removeEventListener('seeked',done);draw()};preview.addEventListener('seeked',done,{once:true});preview.currentTime=t;setTimeout(()=>{preview.removeEventListener('seeked',done);if(box.children.length<times.indexOf(t)+1)resolve()},4000)})}$('#frameCount').textContent=`已抽取 ${box.children.length} 帧`;preview.currentTime=0;});
+
+  const patternRules=[
+    {name:'绝对化/极限表述',level:'high',re:/全网第一|全国第一|行业第一|第一品牌|国家级|世界级|顶级|最好|最强|最有效|绝无仅有|永久|100%|百分之百|零风险|无副作用/g,advice:'核对是否属于绝对化、无法证明或容易误导的表述。删除或改成有证据支持的具体描述。'},
+    {name:'功效/治疗类表达',level:'high',re:/治愈|治疗|根治|消炎|抗炎|药到病除|替代药物|医治|溶脂|祛病|修复.*(疾病|敏感肌|屏障)|消除.*(皱纹|色斑|痘)/g,advice:'核对商品类别和可用资质。普通商品或化妆品不应作疾病治疗、医疗效果或未经证明的功效承诺。'},
+    {name:'效果承诺或虚构对比',level:'high',re:/立刻见效|七天见效|一次.*(就|即可).*(白|瘦|好|消)|使用前后|前后对比|保证.*(有效|瘦|白|不脱妆)|永不.*(脱妆|反弹)|永久.*(美白|祛斑)/g,advice:'确认效果有真实、可核验的依据，避免保证性承诺、虚构效果或误导性前后对比。'},
+    {name:'站外引流/联系方式',level:'high',re:/加微信|加微|微信号|vx号|V信|扫码|二维码|加群|进群|私聊我|私信领取|电话联系|手机号|QQ号/g,advice:'检查平台是否允许该类联系方式或站外导流。删除未经允许的外部联系方式、二维码或引导语。'},
+    {name:'虚假紧迫/诱导互动',level:'medium',re:/最后一天|仅剩\d+件|马上涨价|万人疯抢|点击领奖|点赞就送|转发必得|稳赚不赔/g,advice:'核对促销时间、库存和活动规则是否真实且有凭证；避免虚假稀缺和诱导互动。'},
+    {name:'价格/折扣承诺',level:'medium',re:/全网最低|最低价|原价\s*\d|立省\s*\d+|省下\s*\d+|买一送|限时\s*\d+折/g,advice:'核验价格、原价、折扣、赠品和活动期限与商品页及活动规则一致，并保留依据。'}
+  ];
+  const perfTerms=/美白|祛斑|淡斑|遮瑕|持妆|防水|防汗|抗皱|修复|滋润|保湿|销量|好评率|复购|有效率|提升\d+%/g;
+  function addIssue(arr,level,title,detail,advice){arr.push({level,title,detail,advice})}
+  function analyze(){
+    const text=$('#script').value.trim(), evidence=$('#evidence').value.trim(), category=$('#category').value;
+    const issues=[];
+    if(!currentFile)addIssue(issues,'medium','未上传视频','当前只能扫描口播文本和人工确认项。','上传视频并查看基础信息、抽取关键帧后再检查画面。');
+    if(!text)addIssue(issues,'medium','未填写口播/字幕','文案扫描无法判断视频中的口播和屏幕文字。','粘贴完整口播、字幕及画面文案后重新预审。');
+    for(const rule of patternRules){const found=[...new Set(text.match(rule.re)||[])];if(found.length)addIssue(issues,rule.level,rule.name,`检测到：${found.slice(0,6).join('、')}${found.length>6?'…':''}`,rule.advice)}
+    if(text&&perfTerms.test(text)&&!evidence){perfTerms.lastIndex=0;addIssue(issues,'medium','产品效果表述缺少依据','文案出现功效、效果或数据类词语，但“卖点及证明材料”为空。','补充报告、测试记录、商品页依据；无法证明的效果表述请删除或改成可观察的事实。')}else{perfTerms.lastIndex=0}
+    const manual=$$('#manualList select').map((s,i)=>({i,value:s.value}));
+    for(const m of manual){const c=checks[m.i];if(m.value==='issue')addIssue(issues,c[2],`人工检查：${c[0]}`,`你标记了“存在问题”。`,c[1]);else if(m.value==='pending')addIssue(issues,'low',`待人工确认：${c[0]}`,'尚未标记为已核对。',c[1])}
+    for(const q of $$('.quick'))if(!q.checked)addIssue(issues,'low',`待确认：${q.value}`,'快捷检查项尚未勾选。','逐帧核对后再确认。');
+    if(category==='health')addIssue(issues,'high','医疗健康/保健类专项审核','此类商品可能需要行业准入和特殊资质，关键词扫描无法判断资质是否适用。','先核对当前类目准入及资质要求，并检查功效表述、主体资质和商品资质。');
+    if(currentFile&&preview.videoWidth&&preview.videoWidth<540)addIssue(issues,'medium','视频分辨率较低','检测到视频宽度小于 540 像素，可能影响清晰度。','检查原始文件和画面清晰度；实际规格要求以当前投放入口为准。');
+    const high=issues.filter(x=>x.level==='high').length, medium=issues.filter(x=>x.level==='medium').length;
+    const state=high?'需优先处理':medium?'建议修改/复核':'未发现明显规则线索';
+    const cls=high?'high':medium?'mid':'low';
+    renderResults(issues,state,cls);latestReport={createdAt:new Date().toLocaleString('zh-CN'),file:currentFile?{name:currentFile.name,size:currentFile.size,duration:preview.duration,width:preview.videoWidth,height:preview.videoHeight}:null,category,text,evidence,state,issues,manual:manual.map(m=>({item:checks[m.i][0],status:m.value}))};$('#exportBtn').disabled=false;
+  }
+  function renderResults(issues,state,cls){const el=$('#results');const summary=`<div class="summary"><div><h3>${state}</h3><p>高风险线索 ${issues.filter(i=>i.level==='high').length} 条 · 其他提醒 ${issues.filter(i=>i.level!=='high').length} 条</p></div><span class="badge ${cls}">${cls==='high'?'优先修改':cls==='mid'?'人工复核':'初步自查'}</span></div>`;const rows=issues.length?issues.map(i=>`<div class="issue ${i.level==='high'?'high':i.level==='low'?'low':''}"><span class="dot"></span><div><span class="kind">${i.level==='high'?'HIGH RISK':i.level==='medium'?'REVIEW':'CHECK'}</span><b>${escapeHtml(i.title)}</b><p>${escapeHtml(i.detail)}<br><strong>建议：</strong>${escapeHtml(i.advice)}</p></div></div>`).join(''):`<div class="issue low"><span class="dot"></span><div><span class="kind">NO OBVIOUS MATCH</span><b>未扫描到明显关键词风险</b><p>这不代表素材符合全部规则。请继续核对画面、资质、商品页和当前行业要求。</p></div></div>`;el.innerHTML=summary+`<div class="result-list">${rows}</div>`}
+  function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+  $('#reviewBtn').addEventListener('click',analyze);
+  $('#resetBtn').addEventListener('click',()=>{if(currentUrl)URL.revokeObjectURL(currentUrl);currentUrl=null;currentFile=null;preview.removeAttribute('src');preview.load();videoInput.value='';meta.classList.remove('show');$('#script').value='';$('#evidence').value='';$('#landing').value='';$$('#manualList select').forEach(s=>s.value='pending');$$('.quick').forEach(c=>c.checked=false);$('#results').innerHTML='<div class="empty"><div><div class="empty-icon">◌</div><b>等待开始检查</b><div>上传素材并填写口播后，结果会显示在这里。</div></div></div>';$('#exportBtn').disabled=true;latestReport=null});
+  $('#exportBtn').addEventListener('click',()=>{if(!latestReport)return;const blob=new Blob([JSON.stringify(latestReport,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`预审记录-${new Date().toISOString().slice(0,10)}.json`;a.click();URL.revokeObjectURL(a.href)});
+})();
+</script>
+</body>
+</html>
